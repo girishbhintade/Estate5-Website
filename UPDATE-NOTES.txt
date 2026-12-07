@@ -1,0 +1,23 @@
+ESTATE 5 — Full-width page hero update
+
+This revision makes the About Us, Services, Career and Contact page hero sections full-width, tall cinematic banners matching the Home page hero layout.
+
+Image allocation:
+- Home: approved main architectural hero image (architecture.jpg)
+- About Us: same architectural hero image and overlay treatment
+- Services: same architectural hero image and overlay treatment
+- Career: selected Option 2 image, full-width with matching charcoal/champagne overlay
+- Contact: user-supplied office photograph, full-width with matching charcoal/champagne overlay
+
+All four inner-page hero banners use the same full-bleed scale, centered content, dark cinematic overlay, champagne-gold border and responsive sizing as the Home page.
+
+
+Home page Branding Partners update (29 Nov 2026): Added a continuously scrolling, seamless text-wordmark carousel directly below The ESTATE 5 Advantage. Includes the 19 brand names supplied by the client; no logo artwork or invented partner logos used. Animation pauses on hover and respects reduced-motion preferences.
+
+ABOUT US UPDATE
+- Applied the approved Option 3 Golden Glass Architecture visual as the full-width About Us hero background.
+- Kept the About Us page content and layout unchanged.
+- Retained the existing founder portrait asset without changing the person or clothing. The portrait cutout still needs a cleaner background extraction; this package does not claim that background removal is complete.
+\nLatest refinements: equalized hero supporting lines across pages; matched Services statement typography to body copy; reordered Market Instinct figures; increased Why Us taglines by 1.5pt; matched Founder subheading to biography copy; replaced 12 Services pointer numbers with distinct line icons.\n
+
+Latest correction: removed the horizontal rule ABOVE the founder closing quote while retaining the vertical rule BESIDE it. Services Residential, Commercial and Plotted Development cards now use the same charcoal fill (#090907) and Burnt Amber outline (#B99D73) as the 12 Sales & Marketing cards.

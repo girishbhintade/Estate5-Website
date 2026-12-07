@@ -1,0 +1,21 @@
+ESTATE 5 — FIVE-PAGE WEBSITE PREVIEW
+
+HOW TO VIEW
+1. Extract the complete ZIP file to a folder.
+2. Open the estate5-final-preview folder.
+3. Double-click index.html.
+4. Keep styles.css and the assets folder in the same folder as all HTML pages.
+
+PAGES
+Home | About Us | Services | Career | Contact
+
+CURRENT PREVIEW STATUS
+- Dark luxury / champagne-gold visual theme and architectural background assets are included.
+- Moonrising font file is included and referenced by the stylesheet.
+- Responsive navigation and mobile layout refinements have been applied in this revision.
+- The current logo lockup still needs verification against the supplied original CorelDRAW artwork.
+- Founder portrait background replacement is NOT final; the current taupe portrait still contains visible foliage remnants.
+- Contact form currently opens the visitor's email application (mailto). It is not yet connected to a hosted form service or CRM.
+- This is a review preview, not a production deployment.
+
+FONT SIZE REVISION: Moonrising brand headings and wordmark sizes have been reduced by 2 points (2pt) while retaining the original Moonrising font. Supporting body typography is unchanged.

@@ -1,0 +1,531 @@
+
+@font-face{font-family:Moonrising;src:url('assets/moonrising.ttf') format('truetype');font-display:swap}
+:root{--ink:#08090a;--panel:#111214;--gold:#c9a65b;--gold2:#e1c27e;--ivory:#f4f0e8;--muted:#b9b2a6;--line:rgba(201,166,91,.36);--taupe:#74685C}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--ivory);font-family:Arial,Helvetica,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.serif{font-family:Georgia,'Times New Roman',serif;font-weight:400}.brand{display:flex;align-items:center;gap:13px;white-space:nowrap}.brand img{width:34px;height:43px;object-fit:contain}.brand span{font-family:Moonrising,Georgia,serif;font-size:calc(30px - 2pt);letter-spacing:2px;color:#f8f5ef}.nav{position:sticky;top:0;z-index:20;background:rgba(6,7,8,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(201,166,91,.2)}.navin{max-width:1240px;margin:auto;padding:16px 30px;display:flex;align-items:center;justify-content:space-between;gap:24px}.links{display:flex;gap:30px;align-items:center}.links a{font-size:10px;letter-spacing:2.2px;text-transform:uppercase;color:#d3cec4}.links a:hover,.links a.active{color:var(--gold2)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--gold);padding:13px 21px;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold2);transition:.25s}.btn.fill{background:var(--gold);color:#111;border-color:var(--gold)}.btn:hover,.navcta:hover{background:var(--gold2);color:#111}.hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:#08090a}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,7,.94) 0%,rgba(5,6,7,.74) 48%,rgba(5,6,7,.25) 100%),linear-gradient(0deg,rgba(5,6,7,.65),transparent 55%),url('assets/architecture.jpg') center/cover no-repeat;transform:scale(1.02)}.hero-inner{position:relative;z-index:1;max-width:1240px;width:100%;margin:auto;padding:95px 30px 115px}.eyebrow{color:var(--gold2);font-size:10px;letter-spacing:4px;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:38px;height:1px;background:var(--gold);vertical-align:middle;margin-right:16px}.hero h1{font-family:Moonrising,Georgia,serif;font-weight:400;max-width:790px;font-size:clamp(calc(40px - 2pt),calc(6vw - 2pt),calc(78px - 2pt));line-height:1.08;letter-spacing:1.2px;margin:27px 0 24px;text-transform:uppercase}.hero h1 em{font-style:normal;color:var(--gold2)}.lead{font-size:17px;color:#e2ddd4;max-width:670px}.sublead{font-size:13px;color:#bcb6ab;max-width:650px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.scrollhint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:var(--gold2);font-size:9px;letter-spacing:4px;text-align:center}.section{max-width:1240px;margin:auto;padding:90px 30px}.section.dark{max-width:none;background:#101113}.section.dark>.inner{max-width:1240px;margin:auto}.section h2{font-family:Moonrising,Georgia,serif;font-size:clamp(calc(32px - 2pt),calc(4vw - 2pt),calc(52px - 2pt));font-weight:400;line-height:1.15;margin:14px 0 22px}.gold{color:var(--gold2)}.muted{color:var(--muted)}.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}.architecture-panel{min-height:370px;background:linear-gradient(0deg,rgba(0,0,0,.15),rgba(0,0,0,.15)),url('assets/architecture.jpg') center/cover;border:1px solid var(--line)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{background:linear-gradient(145deg,#171819,#0d0e0f);border:1px solid rgba(201,166,91,.22);padding:30px;min-height:210px}.card .num{color:var(--gold);font-family:Georgia,serif;font-size:26px}.card h3{font-family:Georgia,serif;font-weight:400;font-size:22px;margin:12px 0}.card p{font-size:13px;color:#bcb6ab}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:35px}.stat{background:#101113;padding:25px}.stat strong{display:block;color:var(--gold2);font-family:Georgia,serif;font-size:28px;font-weight:400}.stat span{font-size:11px;color:#c7c0b4;letter-spacing:1px}.pagehero{padding:100px 30px 85px;background:linear-gradient(90deg,rgba(5,6,7,.94),rgba(5,6,7,.66)),url('assets/architecture.jpg') center/cover;border-bottom:1px solid var(--line)}.pagehero .inner{max-width:1240px;margin:auto}.pagehero h1{font-family:Moonrising,Georgia,serif;font-size:clamp(calc(40px - 2pt),calc(6vw - 2pt),calc(68px - 2pt));font-weight:400;line-height:1.1;margin:18px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.portrait{width:100%;max-height:580px;object-fit:cover;object-position:center top;border:1px solid var(--line);background:var(--taupe)}.portrait-frame{background:var(--taupe);padding:0;border:1px solid var(--line)}.quote{border-left:2px solid var(--gold);padding:5px 0 5px 22px;color:#ded7ca;font-family:Georgia,serif;font-size:21px}.list{padding-left:18px;color:#c6bfb3}.list li{margin:8px 0}.cta-band{background:linear-gradient(90deg,#161514,#0d0e0f);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:55px 30px}.cta-inner{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:25px}.form{display:grid;gap:14px;max-width:650px}.form input,.form textarea,.form select{width:100%;background:#111214;border:1px solid #51452e;padding:14px;color:#f4f0e8;font:inherit}.form textarea{min-height:130px}.footer{padding:45px 30px;background:#070809;border-top:1px solid rgba(201,166,91,.22)}.footerin{max-width:1240px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap;color:#aaa396;font-size:12px}.footer .brand span{font-size:calc(25px - 2pt)}.smallcaps{font-size:10px;letter-spacing:2px;color:var(--gold2);text-transform:uppercase}.tagline{font-family:Georgia,serif;color:#e4d8be;font-size:21px}.pill{display:inline-block;border:1px solid var(--line);padding:7px 12px;color:var(--gold2);font-size:10px;letter-spacing:1px;text-transform:uppercase;margin:4px 5px 4px 0}
+@media(max-width:850px){.navin{padding:13px 18px}.links{gap:13px}.links a{font-size:9px;letter-spacing:1px}.navcta{display:none}.intro-grid,.two{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.hero{min-height:650px}.hero-inner{padding:85px 22px 100px}.section{padding:65px 22px}.pagehero{padding:75px 22px 65px}.cta-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.brand img{width:27px;height:35px}.brand span{font-size:calc(23px - 2pt)}.links{gap:9px}.links a{font-size:8px;letter-spacing:.7px}.links a:nth-child(4){display:none}.hero h1{font-size:calc(39px - 2pt)}.cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.stat{padding:18px 14px}.stat strong{font-size:24px}.lead{font-size:15px}}
+
+/* ESTATE 5 refinement pass — responsive navigation and stronger page consistency */
+.navin{min-height:76px}
+.pagehero{position:relative;isolation:isolate;background-position:center 42%;background-size:cover}
+.pagehero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,6,7,.94),rgba(5,6,7,.72) 58%,rgba(5,6,7,.48)),linear-gradient(0deg,rgba(5,6,7,.36),transparent)}
+.hero:before{background-image:linear-gradient(90deg,rgba(5,6,7,.92) 0%,rgba(5,6,7,.72) 48%,rgba(5,6,7,.32) 100%),linear-gradient(0deg,rgba(5,6,7,.62),transparent 55%),url('assets/architecture.jpg')}
+.card,.architecture-panel,.portrait-frame{box-shadow:0 18px 48px rgba(0,0,0,.18)}
+.form input:focus,.form textarea:focus,.form select:focus{outline:1px solid var(--gold2);border-color:var(--gold2)}
+.btn:focus-visible,.nav a:focus-visible,.form button:focus-visible{outline:2px solid var(--gold2);outline-offset:4px}
+@media(max-width:850px){.navin{flex-wrap:wrap;justify-content:center;gap:12px}.brand{margin-right:auto}.links{order:3;width:100%;justify-content:center;flex-wrap:wrap;padding:4px 0 2px}.navcta{display:none}.nav{position:sticky}.links a{font-size:9px;letter-spacing:1.3px;padding:5px 4px}}
+@media(max-width:560px){.navin{padding:10px 14px}.brand{margin:0 auto}.links{gap:5px 12px}.links a{display:inline-block!important;font-size:9px;letter-spacing:.8px}.hero{min-height:620px}.hero-inner{padding:72px 20px 90px}.hero h1{font-size:clamp(34px,9vw,43px);line-height:1.12}.pagehero{padding:68px 20px 58px}.pagehero h1{font-size:clamp(calc(35px - 2pt),calc(9vw - 2pt),calc(48px - 2pt))}.section{padding:58px 20px}.cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.cta-band{padding:42px 20px}.footer{padding:36px 20px}}
+
+/* About page: balanced two-column editorial layouts */
+.who-grid{grid-template-columns:1.05fr .95fr;align-items:stretch}
+.who-aside{align-self:stretch;padding:34px 36px;background:linear-gradient(145deg,#171819,#0d0e0f);border:1px solid rgba(201,166,91,.28);display:flex;flex-direction:column;justify-content:center}
+.who-aside h3,.market-instinct h3{font-family:Moonrising,Georgia,serif;font-size:clamp(calc(24px - 2pt),calc(2.6vw - 2pt),calc(34px - 2pt));font-weight:400;line-height:1.2;margin:18px 0 26px}
+.who-point{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:17px 0;border-top:1px solid rgba(201,166,91,.2)}
+.who-point>span{font-family:Georgia,serif;color:var(--gold2);font-size:20px}
+.who-point strong{font-family:Georgia,serif;font-size:17px;font-weight:400;color:var(--ivory)}
+.who-point p{margin:5px 0 0;color:var(--muted);font-size:12px;line-height:1.65}
+.founder-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.75fr);gap:42px;align-items:start;margin-top:28px}
+.founder-profile{display:grid;grid-template-columns:minmax(220px,.78fr) minmax(0,1.22fr);gap:30px;align-items:start}
+.founder-copy h3{margin:0 0 8px}
+.founder-copy .quote{font-size:18px}
+.market-instinct{padding:30px;background:linear-gradient(145deg,#171819,#0d0e0f);border:1px solid rgba(201,166,91,.28);height:100%}
+.market-instinct h3{margin-bottom:20px}
+.market-instinct .stats{grid-template-columns:1fr 1fr;margin-top:0}
+.market-instinct .stat{padding:20px 16px}
+.market-instinct .stat strong{font-size:25px}
+@media(max-width:850px){.who-grid,.founder-layout{grid-template-columns:1fr;gap:28px}.founder-profile{grid-template-columns:minmax(200px,.8fr) minmax(0,1.2fr);gap:24px}.market-instinct{height:auto}}
+@media(max-width:560px){.who-aside,.market-instinct{padding:24px 20px}.founder-profile{grid-template-columns:1fr}.founder-profile .portrait-frame{max-width:420px}.market-instinct .stats{grid-template-columns:1fr 1fr}}
+
+/* About Us — intentional vertical editorial flow: one section after another */
+.about-stack{display:flex;flex-direction:column;gap:62px}
+.about-block{width:100%;max-width:100%;}
+.about-block>p{max-width:900px}
+.perspective-block{padding:38px 42px;background:linear-gradient(145deg,#171819,#0d0e0f);border:1px solid rgba(201,166,91,.28)}
+.perspective-block h3{font-family:Moonrising,Georgia,serif;font-size:clamp(calc(25px - 2pt),calc(3vw - 2pt),calc(38px - 2pt));font-weight:400;line-height:1.2;margin:16px 0 24px}
+.perspective-list{display:grid;grid-template-columns:1fr;}
+.perspective-list .who-point{max-width:100%;grid-template-columns:44px minmax(0,1fr);padding:19px 0}
+.founder-section .founder-profile-stacked{display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr);gap:42px;align-items:start;margin-top:28px}
+.founder-profile-stacked .portrait-frame{max-width:100%}
+.founder-profile-stacked .portrait{display:block;max-height:620px}
+.founder-copy{max-width:100%}
+.years-section{padding-top:20px}
+.years-section h2{max-width:900px}
+.years-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px}
+.attribution-note{font-size:11px;margin-top:14px;max-width:900px}
+@media(max-width:850px){.about-stack{gap:44px}.founder-section .founder-profile-stacked{grid-template-columns:1fr;gap:26px}.founder-profile-stacked .portrait-frame{max-width:440px}.years-stats{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.perspective-block{padding:25px 21px}.years-section{padding-top:10px}.years-stats{grid-template-columns:1fr 1fr}}
+
+/* Contact page: supplied office image, graded to the ESTATE 5 charcoal/champagne theme */
+.contact-page .pagehero{background-image:linear-gradient(90deg,rgba(5,6,7,.91),rgba(5,6,7,.66) 58%,rgba(5,6,7,.42)),linear-gradient(0deg,rgba(5,6,7,.42),rgba(35,25,14,.12)),url('assets/contact-office.jpg');background-position:center 48%;background-size:cover;}
+/* Frosted navigation header with the existing Moonrising wordmark */
+.nav{background:rgba(6,7,8,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);}
+
+/* Final approved header + page image treatment */
+.brand span{font-family:'Moonrising'!important;font-weight:400;letter-spacing:0;color:#fff;text-transform:none}
+.nav{background:rgba(7,8,9,.62)!important;backdrop-filter:blur(16px) saturate(115%)!important;-webkit-backdrop-filter:blur(16px) saturate(115%)!important;border-bottom:1px solid rgba(201,166,91,.34)}
+.contact-page .pagehero{background-image:linear-gradient(90deg,rgba(5,6,7,.90),rgba(5,6,7,.66) 58%,rgba(5,6,7,.38)),linear-gradient(0deg,rgba(5,6,7,.42),rgba(35,25,14,.10)),url('assets/contact-office.jpg')!important;background-position:center 48%;background-size:cover}
+.career-page .pagehero{background-image:linear-gradient(90deg,rgba(5,6,7,.91),rgba(5,6,7,.68) 58%,rgba(5,6,7,.32)),linear-gradient(0deg,rgba(5,6,7,.38),rgba(35,25,14,.08)),url('assets/career-option-2.jpg')!important;background-position:center 48%;background-size:cover}
+
+
+/* FULL-WIDTH PAGE HEROES — match the Home page's cinematic architectural treatment */
+.pagehero{
+  min-height:690px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:110px 30px 105px;
+  background-color:#08090a;
+  background-image:linear-gradient(90deg,rgba(5,6,7,.93) 0%,rgba(5,6,7,.73) 48%,rgba(5,6,7,.30) 100%),linear-gradient(0deg,rgba(5,6,7,.62),rgba(5,6,7,.08) 58%),url('assets/architecture.jpg');
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+  border-bottom:1px solid rgba(201,166,91,.36);
+}
+.pagehero:before{content:none!important}
+.pagehero .inner{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto}
+.pagehero h1{max-width:850px;font-size:clamp(40px,6vw,72px);line-height:1.08;letter-spacing:1.2px;margin:24px 0}
+.pagehero .lead{max-width:680px;font-size:17px;color:#e2ddd4}
+/* The individual approved images keep the same full-bleed layout and tonal treatment. */
+.career-page .pagehero{background-image:linear-gradient(90deg,rgba(5,6,7,.93) 0%,rgba(5,6,7,.73) 48%,rgba(5,6,7,.30) 100%),linear-gradient(0deg,rgba(5,6,7,.62),rgba(5,6,7,.08) 58%),url('assets/career-option-2.jpg')!important;background-position:center center!important;background-size:cover!important}
+.contact-page .pagehero{background-image:linear-gradient(90deg,rgba(5,6,7,.93) 0%,rgba(5,6,7,.73) 48%,rgba(5,6,7,.30) 100%),linear-gradient(0deg,rgba(5,6,7,.62),rgba(5,6,7,.08) 58%),url('assets/contact-office.jpg')!important;background-position:center center!important;background-size:cover!important}
+@media(max-width:850px){.pagehero{min-height:650px;padding:95px 22px 90px}.pagehero h1{font-size:clamp(38px,7vw,60px)}}
+@media(max-width:560px){.pagehero{min-height:620px;padding:82px 20px 80px;background-position:58% center}.pagehero h1{font-size:clamp(35px,9vw,48px)}.pagehero .lead{font-size:15px}}
+
+
+/* PAGE-SPECIFIC FULL-WIDTH CINEMATIC HEROES — explicit page scoping */
+body.about-page .pagehero,
+body.services-page .pagehero {
+  min-height:690px; width:100%; display:flex; align-items:center; position:relative;
+  isolation:isolate; overflow:hidden; padding:110px 30px 105px; background-color:#08090a;
+  background-image:linear-gradient(90deg,rgba(5,6,7,.93) 0%,rgba(5,6,7,.73) 48%,rgba(5,6,7,.30) 100%),linear-gradient(0deg,rgba(5,6,7,.62),rgba(5,6,7,.08) 58%),url('assets/architecture.jpg') !important;
+  background-size:cover !important; background-position:center center !important; background-repeat:no-repeat;
+  border-bottom:1px solid rgba(201,166,91,.36);
+}
+body.career-page .pagehero {
+  min-height:690px; width:100%; display:flex; align-items:center; position:relative;
+  isolation:isolate; overflow:hidden; padding:110px 30px 105px; background-color:#08090a;
+  background-image:linear-gradient(90deg,rgba(5,6,7,.93) 0%,rgba(5,6,7,.73) 48%,rgba(5,6,7,.30) 100%),linear-gradient(0deg,rgba(5,6,7,.62),rgba(5,6,7,.08) 58%),url('assets/career-option-2.jpg') !important;
+  background-size:cover !important; background-position:center center !important; background-repeat:no-repeat;
+  border-bottom:1px solid rgba(201,166,91,.36);
+}
+body.contact-page .pagehero {
+  min-height:690px; width:100%; display:flex; align-items:center; position:relative;
+  isolation:isolate; overflow:hidden; padding:110px 30px 105px; background-color:#08090a;
+  background-image:linear-gradient(90deg,rgba(5,6,7,.93) 0%,rgba(5,6,7,.73) 48%,rgba(5,6,7,.30) 100%),linear-gradient(0deg,rgba(5,6,7,.62),rgba(5,6,7,.08) 58%),url('assets/contact-office.jpg') !important;
+  background-size:cover !important; background-position:center center !important; background-repeat:no-repeat;
+  border-bottom:1px solid rgba(201,166,91,.36);
+}
+@media(max-width:850px){
+ body.about-page .pagehero,body.services-page .pagehero,body.career-page .pagehero,body.contact-page .pagehero{min-height:650px;padding:95px 22px 90px}
+}
+@media(max-width:560px){
+ body.about-page .pagehero,body.services-page .pagehero,body.career-page .pagehero,body.contact-page .pagehero{min-height:620px;padding:82px 20px 80px;background-position:58% center !important}
+ body.about-page .pagehero h1,body.services-page .pagehero h1,body.career-page .pagehero h1,body.contact-page .pagehero h1{font-size:clamp(35px,9vw,48px)}
+ body.about-page .pagehero .lead,body.services-page .pagehero .lead,body.career-page .pagehero .lead,body.contact-page .pagehero .lead{font-size:15px}
+}
+
+
+/* Home — seamless infinite text-wordmark carousel for Branding Partners */
+.partners-section{padding:82px 0 88px;background:linear-gradient(180deg,#101112 0%,#090a0b 100%);border-top:1px solid rgba(201,166,91,.18);border-bottom:1px solid rgba(201,166,91,.18);overflow:hidden}
+.partners-heading{max-width:1240px;margin:0 auto 34px;padding:0 30px;text-align:center}
+.partners-heading h2{margin:12px 0 0;text-transform:uppercase;font-family:Arial,Helvetica,sans-serif;font-weight:400;font-style:normal}
+.partners-heading h2 .gold{font-weight:400;font-style:normal}
+.partners-marquee{width:100%;overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%)}
+.partners-track{display:flex;width:max-content;animation:estate5-partners-scroll var(--partners-duration,30s) linear infinite;will-change:transform}
+.partners-group{display:flex;align-items:center;flex-shrink:0;gap:65px;padding-right:65px}
+.partner-wordmark{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:12px 0;color:#e9e2d5;font-family:Arial,Helvetica,sans-serif;font-size:clamp(16px,1.55vw,21px);font-weight:400;font-style:normal;letter-spacing:.025em;line-height:1.2;text-transform:uppercase;transition:color .25s ease;text-shadow:0 1px 10px rgba(0,0,0,.18)}
+.partner-wordmark{position:relative}.partner-wordmark:after{content:"✦";position:absolute;left:calc(100% + 25px);top:50%;transform:translateY(-50%);color:var(--gold2);font-size:12px;font-weight:400;line-height:1}
+.partners-marquee:hover .partners-track{animation-play-state:paused}
+.partners-marquee:hover .partner-wordmark{color:#d9bd7d}
+@keyframes estate5-partners-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:700px){.partners-section{padding:62px 0 68px}.partners-heading{padding:0 20px;margin-bottom:25px}.partners-group{gap:65px;padding-right:65px}.partner-wordmark{font-size:16px;padding:10px 0}.partner-wordmark:after{left:calc(100% + 25px)}}
+@media(prefers-reduced-motion:reduce){.partners-track{animation:none;transform:none}.partners-group[aria-hidden="true"]{display:none}}
+
+
+/* Branding Partners: uniform Arial, regular weight, uppercase, non-italic */
+.partners-heading h2,.partners-heading h2 .gold,.partner-wordmark{font-family:Arial,Helvetica,sans-serif!important;font-weight:400!important;font-style:normal!important;text-transform:uppercase!important}
+
+/* Career enquiry form */
+.career-form-wrap{max-width:920px;margin:0 auto}.career-form-wrap h2{font-family:Moonrising,Georgia,serif;font-weight:400;font-size:clamp(34px,4vw,50px);line-height:1.15;margin:14px 0}.career-form-intro{margin:0 0 28px}.career-form{padding:30px;background:linear-gradient(145deg,#171819,#0d0e0f);border:1px solid rgba(201,166,91,.28)}.career-fields{display:grid;grid-template-columns:1fr 1fr;gap:22px 24px}.career-field{display:flex;flex-direction:column;gap:9px}.career-field-full{grid-column:1/-1}.career-field label{font-size:12px;letter-spacing:.4px;color:#eee7db}.career-field label span{color:var(--gold2)}.career-field input,.career-field select{width:100%;min-height:49px;background:#0c0d0e;border:1px solid #51452e;padding:12px 14px;color:#f4f0e8;font:14px Arial,Helvetica,sans-serif;border-radius:0}.career-field input[type=file]{padding:11px}.career-field input:focus,.career-field select:focus{outline:1px solid var(--gold2);border-color:var(--gold2)}.career-field input::placeholder{color:#827b70}.career-field select:invalid{color:#aaa396}.career-field select option{background:#111214;color:#f4f0e8}.career-field small,.career-form-note{font-size:11px;color:#aaa396}.career-submit{margin-top:26px;cursor:pointer}.career-form-note{margin:15px 0 0}@media(max-width:620px){.career-fields{grid-template-columns:1fr}.career-field-full{grid-column:auto}.career-form{padding:22px 18px}}
+
+
+/* Services hero: user-supplied twin-tower development image */
+@font-face{font-family:"Dolce Vita Light";src:url('assets/dolce-vita.ttf') format('truetype');font-weight:300 400;font-style:normal;font-display:swap}
+body.services-page .pagehero{background-image:linear-gradient(90deg,rgba(5,6,7,.93) 0%,rgba(5,6,7,.73) 48%,rgba(5,6,7,.30) 100%),linear-gradient(0deg,rgba(5,6,7,.62),rgba(5,6,7,.08) 58%),url('assets/services-towers.jpg')!important;background-position:center center!important;background-size:cover!important}
+.partner-wordmark{font-family:"Dolce Vita Light",sans-serif!important;font-weight:400!important;letter-spacing:.035em!important}
+
+/* Contact enquiry form: explicitly mark mandatory developer/landowner details */
+.contact-field-label{display:block;color:#eee7db;font-size:11px;letter-spacing:.7px;margin:2px 0 -8px;text-transform:uppercase}
+.required-star{color:var(--gold2);font-weight:400}
+/* Services — land sourcing visual: aerial greenfield development opportunity */
+.services-page .architecture-panel{background-image:linear-gradient(90deg,rgba(5,6,7,.10),rgba(5,6,7,.26)),url('assets/land-sourcing-aerial.jpg');background-position:center;background-size:cover;min-height:370px}
+
+/* Career enquiry layout and field-box labels */
+.career-intro-full{max-width:none;background:#0d0e0f;border-bottom:1px solid var(--line)}
+.career-intro-content{max-width:1240px;margin:0 auto}
+.career-intro-content>p{max-width:1000px}
+.career-departments{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:20px}
+.career-form-wrap-wide{max-width:1240px}
+.career-form-wrap-wide .career-form{width:100%}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.career-field input::placeholder{color:#c5bba9;opacity:1}
+.career-field select:invalid{color:#c5bba9}
+@media(max-width:620px){.career-intro-full{padding-left:20px;padding-right:20px}}
+
+/* About Us approved hero: user's exact Golden Glass Architecture image */
+body.about-page .pagehero{background-image:linear-gradient(90deg,rgba(5,6,7,.90) 0%,rgba(5,6,7,.56) 44%,rgba(5,6,7,.12) 100%),linear-gradient(0deg,rgba(5,6,7,.36),rgba(5,6,7,.02) 58%),url('assets/about-golden-glass.jpg')!important;background-position:center 48%!important;background-size:cover!important}
+
+/* Home-page content refinements */
+.home-lead{font-size:19px}
+.tagline{text-transform:uppercase}
+.expertise-marquee{width:100%;overflow:hidden;margin:28px 0 8px;padding:15px 0;border-top:1px solid rgba(201,166,91,.25);border-bottom:1px solid rgba(201,166,91,.25);mask-image:linear-gradient(90deg,transparent 0%,#000 5%,#000 95%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 5%,#000 95%,transparent 100%)}
+.expertise-track{display:flex;width:max-content;animation:estate5-expertise-scroll 26s linear infinite;will-change:transform}
+.expertise-group{display:flex;align-items:center;flex-shrink:0;gap:32px;padding-right:32px;white-space:nowrap;color:var(--ivory);font-family:Georgia,'Times New Roman',serif;font-size:17px;letter-spacing:.35px}
+.expertise-group i{font-style:normal;color:var(--gold2);font-size:14px}
+.expertise-marquee:hover .expertise-track{animation-play-state:paused}
+@keyframes estate5-expertise-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.advantage-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.advantage-cards .card{min-height:250px}
+@media(max-width:560px){.home-lead{font-size:17px}.expertise-group{font-size:15px;gap:22px;padding-right:22px}.advantage-cards{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.expertise-track{animation:none}.expertise-group[aria-hidden="true"]{display:none}}
+
+/* ESTATE 5 Advantage reference icons */
+.advantage-cards .advantage-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.advantage-cards .advantage-top .num{margin:0}
+.advantage-cards .advantage-icon{width:30px;height:30px;fill:none;stroke:var(--gold2);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;opacity:.98}
+
+/* Requested content refinements — preserve the approved Warm Charcoal palette. */
+.advantage-white{color:var(--ivory)}
+/* Years of Market Instinct: unboxed figures, positioned above Who We Are. */
+.about-page .years-section{padding-top:58px;padding-bottom:58px}
+.about-page .years-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:28px}
+.about-page .years-stats .stat{background:transparent;padding:24px 20px;border-right:1px solid var(--line)}
+.about-page .years-stats .stat:last-child{border-right:0}
+.about-page .years-stats .stat strong{font-size:30px}
+.about-page .attribution-note{font-size:11px;margin-top:16px}
+/* Six Core Values icons use the established champagne-gold line treatment. */
+.about-page .values-cards .card{min-height:230px}
+.about-page .value-icon{width:31px;height:31px;display:block;margin-bottom:17px;fill:none;stroke:var(--gold2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.about-page .values-cards h3{margin-top:0}
+@media(max-width:850px){.about-page .years-stats{grid-template-columns:1fr 1fr}.about-page .years-stats .stat:nth-child(2){border-right:0}.about-page .years-stats .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:560px){.about-page .years-section{padding-top:42px;padding-bottom:42px}.about-page .years-stats .stat{padding:18px 12px}.about-page .years-stats .stat strong{font-size:24px}}
+
+/* About Us lead paragraph: increase only this sentence by 2px; keep eyebrow at its original size. */
+body.about-page .pagehero .lead{font-size:19px}
+@media(max-width:560px){body.about-page .pagehero .lead{font-size:17px}}
+/* WHY ESTATE 5 — content-only addition; existing approved Warm Charcoal palette retained */
+.why-us-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.why-us-grid .card{min-height:185px}
+.why-us-grid .card .num{color:var(--gold2)}
+.why-us-grid .card h3{font-size:19px;line-height:1.35}
+.why-us-grid .card p{font-family:Georgia,serif;font-size:15px;color:var(--ivory)}
+@media(max-width:850px){.why-us-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.why-us-grid{grid-template-columns:1fr}}
+
+/* WHY US cards: unnumbered champagne-gold line icons, matching the approved visual language. */
+.about-page .why-us-grid .why-icon{width:34px;height:34px;display:block;margin:0 0 18px;fill:none;stroke:var(--gold2);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.about-page .why-us-grid .card h3{margin-top:0}
+
+
+/* Who We Are closing statement: champagne-gold vertical accent and +2pt emphasis */
+.who-block .who-closing-line{border-left:2px solid var(--gold2);padding:8px 0 8px 22px;font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:400;line-height:1.65;color:var(--ivory);max-width:900px;margin-top:24px}
+@media(max-width:560px){.who-block .who-closing-line{font-size:20px;padding-left:18px}}
+
+/* Requested typography refinements — retain approved palette and imagery. */
+.home-lead{font-size:18px}
+.tagline{text-transform:none}
+body.about-page .pagehero .lead{font-size:18px}
+@media(max-width:560px){.home-lead{font-size:16px}body.about-page .pagehero .lead{font-size:16px}}
+
+.founder-subheading{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:22px;color:var(--gold2);margin:20px 0 12px}
+
+/* Services page refinements */
+body.services-page .pagehero .lead{font-size:18px}
+body.services-page .service-statement{font-size:13px;line-height:1.8;color:var(--muted);margin-top:0}
+body.services-page .service-capabilities{grid-template-columns:repeat(3,minmax(0,1fr));}
+body.services-page .service-capabilities .card{min-height:190px}
+body.services-page .land-pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;margin:28px 0 30px}
+body.services-page .land-pillar{display:flex;gap:13px;align-items:flex-start;padding:15px 0;border-top:1px solid var(--line)}
+body.services-page .land-icon{flex:0 0 30px;width:30px;height:30px;color:var(--gold2);display:inline-flex;align-items:center;justify-content:center}
+body.services-page .land-icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+body.services-page .land-pillar h3{font-family:Georgia,serif;font-weight:400;font-size:17px;margin:0 0 5px;color:var(--ivory)}
+body.services-page .land-pillar p{font-size:12px;line-height:1.65;color:var(--muted);margin:0}
+@media(max-width:850px){body.services-page .service-capabilities{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){body.services-page .pagehero .lead{font-size:16px}body.services-page .service-capabilities{grid-template-columns:1fr}body.services-page .land-pillars{grid-template-columns:1fr;gap:8px}}
+
+/* Keep the land-sourcing headline on a single line. */
+body.services-page .land-heading{white-space:nowrap;font-size:clamp(15px,2.45vw,32px);letter-spacing:-.35px}
+
+
+/* Services: land headline matches the adjacent section heading size. */
+body.services-page .land-heading{white-space:nowrap;font-size:clamp(calc(32px - 2pt),calc(4vw - 2pt),calc(52px - 2pt));font-weight:400;line-height:1.15}
+/* Number each of the 12 service capability cards at the upper-right inside the card. */
+body.services-page .service-capabilities .card{position:relative;padding-right:58px}
+body.services-page .service-capabilities .service-index{position:absolute;top:20px;right:20px;color:var(--gold2);font-family:Georgia,serif;font-size:18px;font-weight:400;line-height:1;letter-spacing:.04em}
+@media(max-width:560px){body.services-page .service-capabilities .card{padding-right:54px}body.services-page .service-capabilities .service-index{top:17px;right:17px;font-size:17px}}
+
+/* Latest requested Career and Contact typography refinements */
+body.career-page .pagehero .lead{font-size:19px}
+body.contact-page .pagehero .lead{font-size:19px}
+/* Land opportunity section: heading above a balanced text-left / full-image-right row */
+body.services-page .land-section>.land-heading{margin-bottom:28px}
+body.services-page .land-content-row{align-items:start;gap:38px}
+body.services-page .land-content-row>div:first-child{min-width:0}
+body.services-page .land-content-row .architecture-panel{width:100%;min-height:0;aspect-ratio:4 / 3;background-size:contain;background-repeat:no-repeat;background-position:center top;background-color:#08090a}
+@media(max-width:850px){body.services-page .land-content-row{grid-template-columns:1fr;gap:26px}body.services-page .land-content-row .architecture-panel{aspect-ratio:16 / 10}}
+
+/* Requested final refinements — preserve approved Warm Charcoal and champagne-gold design. */
+.about-page .years-stats .stat{text-align:center}
+.about-page .founder-copy .founder-description{font-size:calc(1em - 1pt)}
+.about-page .why-us-grid .card p{font-family:Arial,Helvetica,sans-serif;font-size:8px;line-height:1.55}
+body.services-page .land-content-row .architecture-panel{min-height:330px;aspect-ratio:1 / 1;background-size:cover;background-position:center}
+@media(max-width:850px){body.services-page .land-content-row .architecture-panel{min-height:280px;aspect-ratio:16 / 10}}
+
+/* Latest requested typography and alignment refinements. */
+.about-page .why-us-grid .card p{font-family:Arial,Helvetica,sans-serif;font-size:calc(8px + 4pt);line-height:1.55}
+body.about-page .pagehero .lead{font-size:calc(18px - 1pt)}
+@media(max-width:560px){body.about-page .pagehero .lead{font-size:calc(16px - 1pt)}}
+body.services-page .pagehero .lead{font-size:calc(18px - 1pt)}
+body.career-page .pagehero .lead{font-size:calc(19px - 1pt)}
+body.contact-page .pagehero .lead{font-size:calc(19px - 1pt)}
+/* Match all three Services statements to the site's CTA supporting-copy treatment. */
+body.services-page .service-statement{font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.8;color:var(--muted);font-weight:400}
+/* Stretch the land image to the full height of the left column, down to the enquiry button. */
+body.services-page .land-content-row{align-items:stretch}
+body.services-page .land-content-row .architecture-panel{height:auto;min-height:0;aspect-ratio:auto;align-self:stretch;background-size:cover;background-position:center}
+@media(max-width:850px){body.services-page .land-content-row{align-items:initial}body.services-page .land-content-row .architecture-panel{min-height:280px;aspect-ratio:16 / 10}}
+
+
+/* Latest consistency refinements: shared hero typography across all five pages. */
+body:not(.home-page) .pagehero .lead, .home-lead{font-size:18px !important;line-height:1.65}
+@media(max-width:560px){body:not(.home-page) .pagehero .lead,.home-lead{font-size:16px !important}}
+
+/* Match the three Services explanatory statements to regular body copy. */
+body.services-page .service-statement{font-size:16px !important;line-height:1.8;font-family:Arial,Helvetica,sans-serif;color:var(--muted)}
+
+/* Years of Market Instinct: requested display order and centred alignment. */
+.about-page .years-stats .stat{text-align:center}
+
+/* Why Us supporting lines: +1.5pt from the previous setting. */
+.about-page .why-us-grid .card p{font-size:17px}
+
+/* Founder subheading uses the same type treatment and size as the biography copy. */
+.about-page .founder-subheading{font-family:Arial,Helvetica,sans-serif;font-size:calc(1em - 1pt);font-weight:400;line-height:1.65;color:var(--muted);margin:12px 0}
+
+/* Replace service-card numbers with individual champagne-gold line icons. */
+body.services-page .service-capabilities .card{position:relative;padding-right:30px}
+body.services-page .service-capabilities .service-icon{position:absolute;top:22px;right:22px;width:28px;height:28px;color:var(--gold2);display:inline-flex;align-items:center;justify-content:center}
+body.services-page .service-capabilities .service-icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:560px){body.services-page .service-capabilities .service-icon{top:17px;right:17px;width:25px;height:25px}body.services-page .service-capabilities .service-icon svg{width:24px;height:24px}}
+
+/* Founder portrait: preserve the complete supplied cutout without cropping. */
+.founder-section .portrait-frame{background:#74685C;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.founder-section .portrait{display:block;width:100%;height:auto;max-height:680px;object-fit:contain;object-position:center center;background:#74685C}
+
+/* Founder portrait and approved closing statement share one horizontal row */
+.founder-profile-stacked{grid-template-columns:minmax(0,1fr);}
+.founder-portrait-quote{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.28fr);gap:42px;align-items:center;margin-top:28px;}
+.founder-portrait-quote .portrait-frame{max-width:100%;}
+.founder-portrait-quote .portrait{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;}
+.founder-portrait-quote .quote{margin:0;font-size:21px;line-height:1.65;}
+@media(max-width:850px){.founder-portrait-quote{grid-template-columns:minmax(180px,.8fr) minmax(0,1.2fr);gap:24px;}}
+@media(max-width:560px){.founder-portrait-quote{grid-template-columns:1fr;gap:18px;}.founder-portrait-quote .portrait-frame{max-width:440px;}}
+
+
+/* Founder section: portrait on the left, full description on the right.
+   The portrait frame stretches to the description height so the closing line
+   finishes level with (not below) the photograph. */
+.about-page .founder-section .founder-layout-final{
+  display:grid;
+  grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr);
+  gap:38px;
+  align-items:stretch;
+  margin-top:28px;
+}
+.about-page .founder-section .founder-layout-final .founder-portrait-left{
+  width:100%;
+  height:100%;
+  min-height:100%;
+  align-self:stretch;
+  background:#74685C;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.about-page .founder-section .founder-layout-final .founder-portrait-left .portrait{
+  width:100%;
+  height:100%;
+  max-height:none;
+  object-fit:cover;
+  object-position:center top;
+  display:block;
+}
+.about-page .founder-section .founder-layout-final .founder-copy{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+}
+.about-page .founder-section .founder-layout-final .founder-closing-quote{
+  margin:24px 0 0;
+  padding-top:18px;
+  border-top:1px solid var(--line);
+  font-size:21px;
+  line-height:1.55;
+  color:var(--gold2);
+}
+@media(max-width:850px){
+  .about-page .founder-section .founder-layout-final{grid-template-columns: minmax(190px,.8fr) minmax(0,1.2fr);gap:24px}
+}
+@media(max-width:650px){
+  .about-page .founder-section .founder-layout-final{grid-template-columns:1fr;gap:22px}
+  .about-page .founder-section .founder-layout-final .founder-portrait-left{height:auto;min-height:0;max-width:440px}
+  .about-page .founder-section .founder-layout-final .founder-portrait-left .portrait{height:auto;max-height:620px}
+}
+
+/* User-directed colour corrections — 5 Dec 2026. Only the named sections are changed. */
+/* HOME: Our Expertise in Motion — preserve existing heading typography/colours. */
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) {background:#6C5636;}
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card{background:#B99D73;border:1px solid rgba(9,9,7,.28);}
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card .num{color:#6C5636;}
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card h3,
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card p{color:#F4F0E8;}
+/* HOME: Branding Partners gradient, charcoal to earth brown. */
+.partners-section{background:linear-gradient(110deg,#090907 0%,#6C5636 100%);}
+/* ABOUT: Why Us cards — change only their box fill; retain current typography and icon colours. */
+.about-page .why-us-grid .card{background:#6C5636;}
+/* ABOUT: ESTATE 5 Perspective — change only the background. */
+.about-page .perspective-block{background:#6C5636;}
+/* SERVICES: capability cards — charcoal fill with burnt-amber outline; retain existing text and icons. */
+body.services-page .service-capabilities .card{background:#090907;border:1px solid #B99D73;}
+
+/* ESTATE 5 — user-approved Step 1 colour refinements, 6 Dec 2026 */
+/* Home: expertise section and its three cards use the same deep brown surface. */
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) { background:#3B3022 !important; }
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card {
+  background:#3B3022 !important;
+  border:1px solid rgba(244,240,232,.28) !important;
+}
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card .num,
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card h3,
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card p { color:#F4F0E8 !important; }
+/* Home: vertical gradient, charcoal at the top to earth brown at the bottom. */
+.partners-section { background:linear-gradient(180deg,#090907 0%,#6C5636 100%) !important; }
+/* About: only the specified card and perspective backgrounds change. */
+.about-page .why-us-grid .card,
+.about-page .perspective-block { background:#3B3022 !important; }
+/* Services: the three project-type cards match the 12 Sales & Marketing capability cards. */
+body.services-page > section:first-of-type .cards > .card,
+body.services-page .service-capabilities .card {
+  background:#090907 !important;
+  border:1px solid #B99D73 !important;
+}
+
+/* ESTATE 5 user-requested refinements — 6 Dec 2026 */
+/* Home: only the three expertise card numbers use Burnt Amber; headings retain their existing colour. */
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) .card .num{color:#B99D73 !important;}
+/* About: Why Us cards reuse the same charcoal gradient treatment as Our Values cards. */
+.about-page .why-us-grid .card{background:linear-gradient(145deg,#171819,#0d0e0f) !important;border:1px solid rgba(201,166,91,.22) !important;}
+/* About: Perspective background spans the full viewport width; inner text styling remains unchanged. */
+.about-page .perspective-block{width:100vw;max-width:none;margin-left:calc(50% - 50vw);padding-left:max(30px,calc((100vw - 1180px)/2));padding-right:max(30px,calc((100vw - 1180px)/2));border-left:0;border-right:0;}
+/* About: remove the horizontal/vertical accent rule from the founder closing statement. */
+.about-page .founder-copy .founder-closing-quote{border:0;padding-left:0;}
+/* Services: project-type cards and all Sales & Marketing cards share identical charcoal fill and amber outline. */
+body.services-page > section:first-of-type .cards > .card,
+body.services-page .service-capabilities .card{background:#090907 !important;border:1px solid #B99D73 !important;}
+
+
+/* Exact correction from user's visual reference: keep only the vertical quote accent. */
+.about-page .founder-section .founder-layout-final .founder-closing-quote{
+  border-top:0 !important;
+  border-left:2px solid var(--gold) !important;
+  padding-top:0 !important;
+  padding-left:22px !important;
+}
+/* Services: project-type cards must match the Sales & Marketing capability cards exactly. */
+body.services-page main > section:nth-of-type(2) > .cards > .card,
+body.services-page .service-capabilities > .card{
+  background:#090907 !important;
+  border:1px solid #B99D73 !important;
+}
+
+/* User's latest precise refinements — 6 Dec 2026 */
+/* Home: vertical accent beside the strategy tagline, without a horizontal rule. */
+body:not(.about-page):not(.services-page) .intro-grid .tagline{
+  border-left:2px solid var(--gold);
+  border-top:0;
+  padding:4px 0 4px 20px;
+  margin-top:22px;
+}
+/* Services: the three mandate cards use exactly the same surface, outline and spacing as the 12 capability cards. */
+body.services-page main > section:nth-of-type(2) .cards > .card,
+body.services-page .service-capabilities .card{
+  background:#090907 !important;
+  border:1px solid #B99D73 !important;
+  border-radius:0 !important;
+  padding:30px !important;
+  min-height:190px;
+}
+/* Career: Be Part of the Journey section background. */
+body.career-page .career-intro-full{background:#3B3022 !important;}
+
+/* Shared card treatment requested: match Why Us cards across Home expertise and Services cards. */
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) > .card,
+body.services-page main > section:nth-of-type(2) > .cards > .card,
+body.services-page .service-capabilities > .card,
+.about-page .why-us-grid > .card {
+  background:linear-gradient(145deg,#171819,#0d0e0f) !important;
+  border:1px solid rgba(201,166,91,.22) !important;
+  border-radius:0 !important;
+}
+
+/* User's latest Home page refinements — 6 Dec 2026 */
+/* Our Expertise in Motion: the three cards use deep brown fill, Burnt Amber outline, and Soft Ivory text/numbers. */
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) > .card {
+  background:#3B3022 !important;
+  border:1px solid #B99D73 !important;
+}
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) > .card .num,
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) > .card h3,
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) > .card p {
+  color:#F4F0E8 !important;
+}
+/* Branding Partners: vertical gradient, deep brown at the top to charcoal at the bottom. */
+.partners-section {
+  background:linear-gradient(180deg,#3B3022 0%,#090907 100%) !important;
+}
+
+/* ESTATE 5 — consistent Burnt Amber outlines for requested cards and form fields. */
+:root{--estate5-outline:#B99D73;}
+.advantage-cards > .card,
+.about-page .why-us-grid > .card,
+.about-page .values-cards > .card,
+body:not(.about-page):not(.services-page) .section.dark:has(.cards:not(.advantage-cards)) .cards:not(.advantage-cards) > .card,
+body.services-page main > section:nth-of-type(2) > .cards > .card,
+body.services-page .service-capabilities > .card{
+  border:1px solid var(--estate5-outline) !important;
+}
+.career-form input,
+.career-form select,
+.career-form textarea,
+.contact-page .form input,
+.contact-page .form select,
+.contact-page .form textarea,
+body:not(.career-page):not(.services-page):not(.about-page) .form input,
+body:not(.career-page):not(.services-page):not(.about-page) .form select,
+body:not(.career-page):not(.services-page):not(.about-page) .form textarea{
+  border:1px solid var(--estate5-outline) !important;
+}
+.form-heading{font-weight:400 !important;}
+
+
+/* ESTATE 5 section background differentiation */
+.about-page .vision-mission-section{background:#090907 !important;}
+.about-page .values-section{background:#08090A !important;}
+body.services-page .land-potential-full-bg{max-width:none !important;width:100%;background:#3B3022 !important;}
+body.services-page .land-potential-full-bg>.eyebrow,body.services-page .land-potential-full-bg>.land-heading,body.services-page .land-potential-full-bg>.land-content-row{max-width:1180px;margin-left:auto;margin-right:auto;}
+body.services-page .land-potential-full-bg>.eyebrow{padding-left:0;padding-right:0;}
+@media(max-width:850px){body.services-page .land-potential-full-bg>.eyebrow,body.services-page .land-potential-full-bg>.land-heading,body.services-page .land-potential-full-bg>.land-content-row{margin-left:0;margin-right:0;}}
