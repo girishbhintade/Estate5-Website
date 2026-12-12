@@ -19,10 +19,19 @@ if(careerForm){
  const cv=document.getElementById('careerCV');
  const note=document.getElementById('careerFormNote');
  cv.addEventListener('change',()=>{const f=cv.files[0];if(f&&f.size>5*1024*1024){cv.setCustomValidity('CV must be 5 MB or smaller.');note.textContent='The selected CV is larger than 5 MB. Please choose a smaller file.';}else{cv.setCustomValidity('');note.textContent='Your required details must be completed and a valid CV attached before you can proceed.';}});
- careerForm.addEventListener('submit',e=>{e.preventDefault();cv.setCustomValidity('');const f=cv.files[0];if(!careerForm.reportValidity())return;if(!f)return;if(f.size>5*1024*1024){cv.setCustomValidity('CV must be 5 MB or smaller.');careerForm.reportValidity();return;}const ext=f.name.split('.').pop().toLowerCase();if(!['pdf','docx'].includes(ext)){cv.setCustomValidity('Please attach a PDF or DOCX file.');careerForm.reportValidity();return;}
+ careerForm.addEventListener('submit',async e=>{e.preventDefault();cv.setCustomValidity('');const f=cv.files[0];if(!careerForm.reportValidity())return;if(!f)return;if(f.size>5*1024*1024){cv.setCustomValidity('CV must be 5 MB or smaller.');careerForm.reportValidity();return;}const ext=f.name.split('.').pop().toLowerCase();if(!['pdf','docx'].includes(ext)){cv.setCustomValidity('Please attach a PDF or DOCX file.');careerForm.reportValidity();return;}
  const d=new FormData(careerForm);const lines=['Career Enquiry - ESTATE 5','',`Full Name: ${d.get('full_name')}`,`Phone Number: ${d.get('phone')}`,`Email Address: ${d.get('email')||'Not provided'}`,`Department: ${d.get('department')}`,`Total Experience: ${d.get('experience')||'Not provided'}`,`Monthly Salary: ${d.get('monthly_salary')}`,`CV file to attach: ${f.name}`];
- note.textContent='Your email app will open with your enquiry details. Please attach the selected CV file to that email before sending.';
- window.location.href='mailto:girish@estate5.co.in?subject='+encodeURIComponent('Career Enquiry - ESTATE 5')+'&body='+encodeURIComponent(lines.join('\n'));
+ note.textContent='Submitting your application securely...';
+ const submitButton=careerForm.querySelector('button[type="submit"]');
+ submitButton.disabled=true;
+ try{
+  const response=await fetch('/api/career',{method:'POST',body:d});
+  const result=await response.json().catch(()=>({}));
+  if(!response.ok)throw new Error(result.error||'Unable to submit your application. Please try again.');
+  note.textContent='Thank you. Your career application has been submitted successfully.';
+  careerForm.reset();
+ }catch(error){note.textContent=error.message||'Something went wrong. Please try again or email girish@estate5.co.in.';}
+ finally{submitButton.disabled=false;}
  });
 }
 </script></body></html>
