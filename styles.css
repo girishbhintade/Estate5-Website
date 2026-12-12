@@ -529,3 +529,35 @@ body.services-page .land-potential-full-bg{max-width:none !important;width:100%;
 body.services-page .land-potential-full-bg>.eyebrow,body.services-page .land-potential-full-bg>.land-heading,body.services-page .land-potential-full-bg>.land-content-row{max-width:1180px;margin-left:auto;margin-right:auto;}
 body.services-page .land-potential-full-bg>.eyebrow{padding-left:0;padding-right:0;}
 @media(max-width:850px){body.services-page .land-potential-full-bg>.eyebrow,body.services-page .land-potential-full-bg>.land-heading,body.services-page .land-potential-full-bg>.land-content-row{margin-left:0;margin-right:0;}}
+
+
+/* 12 Dec 2026: prevent horizontal page overflow while preserving the approved design. */
+html,body{max-width:100%;overflow-x:clip}
+.about-page .perspective-block{
+  width:auto;
+  max-width:100%;
+  margin-left:0;
+  margin-right:0;
+  padding-left:clamp(21px,4vw,42px);
+  padding-right:clamp(21px,4vw,42px);
+}
+body.services-page .land-heading{
+  white-space:normal;
+  max-width:100%;
+  overflow-wrap:anywhere;
+  font-size:clamp(26px,4vw,46px);
+  letter-spacing:0;
+}
+.whatsapp-float{
+  position:fixed;right:22px;bottom:22px;z-index:1000;
+  width:58px;height:58px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:#25D366;color:#fff;
+  box-shadow:0 5px 22px rgba(0,0,0,.38);
+  border:2px solid rgba(255,255,255,.9);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.whatsapp-float:hover{transform:translateY(-3px);box-shadow:0 8px 26px rgba(0,0,0,.45)}
+.whatsapp-float svg{width:31px;height:31px;fill:currentColor}
+.whatsapp-float:focus-visible{outline:3px solid var(--gold2);outline-offset:4px}
+@media(max-width:560px){.whatsapp-float{width:54px;height:54px;right:16px;bottom:16px}}
