@@ -610,11 +610,11 @@ body.about-page .perspective-block{
 }
 body.about-page .perspective-block::before{content:none !important;display:none !important;}
 
-/* Remove only the inset overlay. Restore the previously approved OUTSIDE shadow frame. */
+/* Match the outside hero-image outline to the exact gold used by the “Begin a Conversation” navigation link. */
 .hero:after,.pagehero:after{content:none !important;display:none !important;}
 .hero,.pagehero{
-  box-shadow:0 0 0 2px #A65E2E,0 0 0 3px rgba(201,166,91,.22) !important;
+  box-shadow:0 0 0 2px var(--gold) !important;
 }
 @media(max-width:560px){
-  .hero,.pagehero{box-shadow:0 0 0 1.5px #A65E2E,0 0 0 2.5px rgba(201,166,91,.22) !important;}
+  .hero,.pagehero{box-shadow:0 0 0 1.5px var(--gold) !important;}
 }
