@@ -534,12 +534,26 @@ body.services-page .land-potential-full-bg>.eyebrow{padding-left:0;padding-right
 /* 12 Dec 2026: prevent horizontal page overflow while preserving the approved design. */
 html,body{max-width:100%;overflow-x:clip}
 .about-page .perspective-block{
+  position:relative;
+  isolation:isolate;
   width:auto;
   max-width:100%;
   margin-left:0;
   margin-right:0;
   padding-left:clamp(21px,4vw,42px);
   padding-right:clamp(21px,4vw,42px);
+  background:transparent !important;
+}
+.about-page .perspective-block::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  top:0;
+  bottom:0;
+  left:50%;
+  width:100vw;
+  transform:translateX(-50%);
+  background:#3B3022;
 }
 body.services-page .land-heading{
   white-space:normal;
@@ -561,3 +575,46 @@ body.services-page .land-heading{
 .whatsapp-float svg{width:31px;height:31px;fill:currentColor}
 .whatsapp-float:focus-visible{outline:3px solid var(--gold2);outline-offset:4px}
 @media(max-width:560px){.whatsapp-float{width:54px;height:54px;right:16px;bottom:16px}}
+
+
+/* ESTATE 5 — subtle Burnt Amber outline around the top hero image on all five pages.
+   Home uses .hero; inner pages use .pagehero. The inset frame stays within the image
+   and does not change layout dimensions or create horizontal overflow. */
+.hero,.pagehero{position:relative;isolation:isolate;overflow:hidden}
+.hero:after,.pagehero:after{
+  content:"";
+  position:absolute;
+  z-index:2;
+  pointer-events:none;
+  inset:16px;
+  border:2px solid #A65E2E;
+  box-shadow:inset 0 0 0 1px rgba(201,166,91,.16),0 0 18px rgba(166,94,46,.12);
+}
+@media(max-width:560px){
+  .hero:after,.pagehero:after{inset:9px;border-width:1.5px}
+}
+
+/* ESTATE 5 visual correction — full-bleed Aspect background and an OUTSIDE hero-image frame. */
+/* The Aspect panel itself breaks out of the centred content column.
+   Its own background fills the viewport; inner copy remains aligned to the site grid. */
+body.about-page .perspective-block{
+  box-sizing:border-box !important;
+  width:100vw !important;
+  max-width:100vw !important;
+  margin-left:calc(50% - 50vw) !important;
+  margin-right:calc(50% - 50vw) !important;
+  padding-left:max(21px,calc((100vw - 1180px)/2)) !important;
+  padding-right:max(21px,calc((100vw - 1180px)/2)) !important;
+  background:#3B3022 !important;
+  border:0 !important;
+}
+body.about-page .perspective-block::before{content:none !important;display:none !important;}
+
+/* Match the outside hero-image outline to the exact gold used by the “Begin a Conversation” navigation link. */
+.hero:after,.pagehero:after{content:none !important;display:none !important;}
+.hero,.pagehero{
+  box-shadow:0 0 0 2px var(--gold) !important;
+}
+@media(max-width:560px){
+  .hero,.pagehero{box-shadow:0 0 0 1.5px var(--gold) !important;}
+}
